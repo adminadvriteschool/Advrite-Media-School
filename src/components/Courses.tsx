@@ -1,7 +1,7 @@
 import { Clock, Calendar } from 'lucide-react';
-import aiArtwork from '../assets/ai_artwork.png';
-import premiereEditing from '../assets/premiere_editing.png';
-import afterEffects from '../assets/after_effects.png';
+import aiArtwork from '../../assets/ai_artwork.png';
+import premiereEditing from '../../assets/premiere_editing.png';
+import afterEffects from '../../assets/after_effects.png';
 
 const Courses = () => {
   const courses = [

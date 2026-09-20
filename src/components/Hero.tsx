@@ -1,5 +1,5 @@
 import { Play, Calendar, Video, Star, Award } from 'lucide-react';
-import workspaceEditor from '../assets/workspace_editor.png';
+import workspaceEditor from '../../assets/workspace_editor.png';
 
 const Hero = () => {
   return (
@@ -10,14 +10,16 @@ const Hero = () => {
         <div className="text-white z-10 animate-fade-up max-w-[620px]">
           <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/[0.05] border border-white/10 backdrop-blur-md mb-6 w-fit">
             <span className="w-2 h-2 rounded-full bg-[#00CCCC] animate-pulse"></span>
-            <span className="text-xs sm:text-sm font-semibold tracking-wide text-white">
-              Advrite Media School <span className="text-white/30 mx-1.5">•</span> <span className="text-[#00CCCC]">An Education Division of Advrite</span>
-            </span>
+            <h1 className="text-xs sm:text-sm font-semibold tracking-wide text-white inline m-0 p-0">
+              Advrite Media School
+            </h1>
+            <span className="text-white/30 mx-1.5">•</span>
+            <span className="text-[#00CCCC] text-xs sm:text-sm font-semibold tracking-wide">An Education Division of Advrite</span>
           </div>
-          <h1 className="text-[36px] md:text-[48px] lg:text-[72px] xl:text-[80px] font-extrabold leading-[1.1] mb-8">
+          <div className="text-[36px] md:text-[48px] lg:text-[72px] xl:text-[80px] font-extrabold leading-[1.1] mb-8">
             MASTER CREATIVE SKILLS.<br />
             SHAPE <span className="text-viz-primary text-glow">YOUR FUTURE.</span>
-          </h1>
+          </div>
           <p className="text-gray-300 text-lg md:text-xl max-w-lg mb-12 leading-relaxed">
             Industry-focused courses in Design, Video Editing, Motion Graphics and more. 
             Learn from experts and build real-world projects.

@@ -1,8 +1,6 @@
 import { Instagram, Linkedin, Youtube, Triangle } from 'lucide-react';
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear();
-
   return (
     <footer className="bg-viz-black pt-32 pb-8 border-t border-white/5 mt-auto relative z-10">
       <div className="max-w-[1560px] mx-auto px-6 md:px-10 lg:px-12 xl:px-16 w-full">
@@ -65,7 +63,7 @@ const Footer = () => {
         {/* Bottom Text */}
         <div className="text-center border-t border-white/10 pt-8">
           <p className="text-gray-500 text-xs">
-            © {currentYear} Advrite Media School. All rights reserved.
+            © 2026 Advrite Media School. All Rights Reserved.
           </p>
         </div>
 
