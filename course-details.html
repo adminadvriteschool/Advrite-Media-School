@@ -165,9 +165,14 @@
 
         /* Mobile Responsive Enhancements */
         @media (max-width: 768px) {
+            .course-hero-media,
+            .course-media-card {
+                display: none !important;
+            }
             .course-hero-section {
                 padding-top: 1.5rem !important;
-                padding-bottom: 2.25rem !important;
+                padding-bottom: 2rem !important;
+                gap: 0 !important;
             }
             .course-hero-badge {
                 margin-bottom: 0.875rem !important;
@@ -194,16 +199,12 @@
                 font-size: 0.9375rem !important;
                 min-height: 48px !important;
             }
-            .course-media-card {
-                margin-top: 1.25rem !important;
-                aspect-ratio: 16 / 10 !important;
-            }
             .course-section-py {
-                padding-top: 2.5rem !important;
-                padding-bottom: 2.5rem !important;
+                padding-top: 2rem !important;
+                padding-bottom: 2rem !important;
             }
             .course-section-mb {
-                margin-bottom: 2rem !important;
+                margin-bottom: 1.75rem !important;
             }
         }
     </style>
@@ -285,9 +286,9 @@
                     </a>
                 </div>
             </div>
-            <!-- Right Column / Hero Media Card -->
-            <div class="animate-fade-up delay-200 relative lg:ml-auto w-full max-w-lg mx-auto lg:max-w-none">
-                <div class="course-media-card w-full aspect-[16/10] sm:aspect-[4/3] bg-gray-900 rounded-2xl md:rounded-3xl overflow-hidden shadow-lg lg:shadow-2xl relative group border border-gray-100 flex items-center justify-center">
+            <!-- Right Column / Hero Media Card (Desktop only) -->
+            <div class="course-hero-media animate-fade-up delay-200 relative lg:ml-auto w-full max-w-lg mx-auto lg:max-w-none hidden md:block">
+                <div class="course-media-card w-full aspect-[4/3] bg-gray-900 rounded-3xl overflow-hidden shadow-2xl relative group border border-gray-100 flex items-center justify-center">
                     <img id="hero-img-el" src="./assets/ai_artwork.png" alt="Course Preview" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                     <div id="hero-image" class="absolute inset-0 bg-cover bg-center opacity-0 pointer-events-none"></div>
                     <div class="absolute inset-0 bg-black/10 group-hover:bg-black/5 transition-colors pointer-events-none"></div>
